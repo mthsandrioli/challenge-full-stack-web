@@ -11,6 +11,9 @@ FRONT:
     3. Com mais tempo disponível para a entrega, provavelmente implementaria login e autenticação do usuário, além de testes unitários para o front também.
     4. Tomei a liberdade de alterar o layout, conforme instruído na descrição da tarefa. Espero que gostem!
 
+Para testar, basta criar challange_db (alterar as credenciais do banco em .env, se necessário). Rodar "npm start" para iniciar o servidor e "npm run dev" para o front. 
+Qualquer dúvida ou dificuldade, estou a disposição.
+
 OBS: Acabei não utilizando o git. Por se tratar de um projeto de rápida implementação, subi o projeto apenas depois de concluído para meu repositório. 
 Apenas depois de finalizá-lo, percebi que seria um dos critérios de avaliação. Este foi o único ponto que identifiquei que ficou faltando, os demais requisitos 
 (incluindo todos os obrigatórios) estão sendo atendidos.  
